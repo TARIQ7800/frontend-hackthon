@@ -13,7 +13,7 @@ const FamilyMemberList = () => {
   useEffect(() => {
     const fetchMembers = async () => {
       try {
-        const res = await fetch(`http://localhost:7000/api/family/user/${userId}`);
+        const res = await fetch(`https://backendonly.vercel.app/api/family/user/${userId}`);
         const data = await res.json();
         if (data.success) setFamilyMembers(data.members);
       } catch (err) {
@@ -26,7 +26,7 @@ const FamilyMemberList = () => {
   // ✅ Add new member
   const addMember = async (memberData) => {
     try {
-      const res = await fetch("http://localhost:7000/api/family/add", {
+      const res = await fetch("https://backendonly.vercel.app/api/family/add", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ...memberData, user: userId }),

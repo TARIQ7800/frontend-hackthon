@@ -29,7 +29,7 @@ const MemberDetail = () => {
   useEffect(() => {
     const fetchMember = async () => {
       try {
-        const res = await fetch(`http://localhost:7000/api/family/${id}`);
+        const res = await fetch(`https://backendonly.vercel.app/api/family/${id}`);
         const data = await res.json();
         if (data.success) setMember(data.member);
       } catch (err) {
@@ -42,7 +42,7 @@ const MemberDetail = () => {
   // 📄 Fetch all reports of this member
   const fetchReports = async () => {
     try {
-      const res = await fetch(`http://localhost:7000/api/reports/member/${id}`);
+      const res = await fetch(`https://backendonly.vercel.app/api/reports/member/${id}`);
       const data = await res.json();
       if (data.success) setReports(data.reports);
     } catch (err) {
@@ -78,7 +78,7 @@ const MemberDetail = () => {
         }
       }
 
-      const res = await fetch("http://localhost:7000/api/reports/add", {
+      const res = await fetch("https://backendonly.vercel.app/api/reports/add", {
         method: "POST",
         body: fd,
       });

@@ -28,7 +28,7 @@ const ResetPassword = () => {
 
     try {
       const res = await axios.post(
-        `http://localhost:7000/auth/reset-password/${token}`,
+        `https://backendonly.vercel.app/auth/reset-password/${token}`,
         { newPassword: password }
       );
 

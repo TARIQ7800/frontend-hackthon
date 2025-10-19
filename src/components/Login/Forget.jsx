@@ -15,7 +15,7 @@ const Forget = () => {
 
     try {
       const res = await axios.post(
-        "http://localhost:7000/auth/forget-password",
+        "https://backendonly.vercel.app/auth/forget-password",
         { email },
         { withCredentials: true }
       );

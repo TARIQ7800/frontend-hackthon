@@ -8,7 +8,7 @@ const AllDoctors = () => {
   useEffect(() => {
     const fetchDoctors = async () => {
       try {
-        const res = await fetch("http://localhost:7000/api/doctors/getDoctor");
+        const res = await fetch("https://backendonly.vercel.app/api/doctors/getDoctor");
         const data = await res.json();
         if (data.success) {
           setDoctors(data.doctors);

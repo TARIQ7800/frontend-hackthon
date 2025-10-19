@@ -19,7 +19,7 @@ const SignUp = () => {
   const signUp = async () => {
     try {
       const res = await axios.post(
-        "http://localhost:7000/auth/signup",
+        "https://backendonly.vercel.app/auth/signup",
         { firstName, lastName, email, password },
         { withCredentials: true }
       );
